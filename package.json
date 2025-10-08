@@ -1,0 +1,14 @@
+{
+  "name": "evernote-ui-tests-task5",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Task 5 - Evernote UI tests using Cypress (JS + POM)",
+  "scripts": {
+    "open": "cypress open",
+    "test": "cypress open",
+    "run:headless": "cypress run --browser chrome"
+  },
+  "devDependencies": {
+    "cypress": "^13.13.2"
+  }
+}
